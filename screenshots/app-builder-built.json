@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Solly Motsoane — Lead Technical Engineer",
+      "hasCanvas": false,
+      "bodyTextLen": 7919,
+      "bodyTextHash": "7c05905e41e846e24d4676b901e95b56ca7478f1c54cc4cff350bc95a3740114",
+      "bodyTextPrefix": "Skip to work Solly Motsoane Work Experience Writing CV Contact P",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Solly Motsoane — Lead Technical Engineer",
+      "hasCanvas": false,
+      "bodyTextLen": 7884,
+      "bodyTextHash": "d141c12cacdd1e7ce4ee5dbece4c0362269868cc3e4eb1a52e8d2fd1ca8594a8",
+      "bodyTextPrefix": "Skip to work Solly Motsoane PRETORIA, SOUTH AFRICA Solly Motsoan",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}
