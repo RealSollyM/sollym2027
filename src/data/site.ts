@@ -11,7 +11,7 @@ export const site = {
   phoneDisplay: "+27 76 520 7876",
   phoneHref: "tel:+27765207876",
   whatsapp: "https://wa.me/27765207876",
-  portrait: "/images/solly.jpg",
+  portrait: "/images/realsollym.png",
   summary:
     "Full-stack systems engineer with more than twenty years of shipping software across web, mobile, and desktop. I turn business problems into products — from insurance and hospitality platforms to the companies I founded.",
   quote:
